@@ -13,22 +13,22 @@
 /* Light theme values */
 :root,
 [data-theme="light"] {
-  --background: #fdfdfd;
-  --foreground: #282728;
-  --accent: #006cac;
-  --accent-foreground: #ffffff;
-  --muted: #e6e6e6;
-  --muted-foreground: #6b7280;
-  --border: #ece9e9;
+  --background: #faeaec;
+  --foreground: #292923;
+  --accent: #c82da1;
+  --accent-foreground: #f9fbfb;
+  --muted: #ede3ea;
+  --muted-foreground: #7c7e63;
+  --border: #dec9d9;
 }
 
 /* Dark theme values */
 [data-theme="dark"] {
-  --background: #212737;
-  --foreground: #eaedf3;
-  --accent: #ff6b01;
-  --accent-foreground: #ffffff;
-  --muted: #343f60;
-  --muted-foreground: #afb9ca;
-  --border: #ab4b08;
+  --background: #332014;
+  --foreground: #e4e6ec;
+  --accent: #15ef20;
+  --accent-foreground: #e0ebe7;
+  --muted: #283e29;
+  --muted-foreground: #a6abba;
+  --border: #46954a;
 }
